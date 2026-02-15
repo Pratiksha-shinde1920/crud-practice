@@ -10,7 +10,7 @@ const app = express()
 
 app.use(cors({
     origin: process.env.NODE_ENV === "production"
-        ? "https://fullstack-client-sand.vercel.app"
+        ? "https://crud-practice-client.vercel.app"
         : "http://localhost:3000",
     credentials: true
 })) // middleware
